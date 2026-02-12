@@ -1,0 +1,8 @@
+# Performance
+The Cayman GT4’s 3.8-litre engine takes the place of the GTS’s 3.4 litres, lifting power from 335hp to 385hp. Combined with a lot of effort from Porsche’s engineers to shed a few kilos from its kerb weight, and the GT4 is predictably a shade faster than the previous quickest Cayman. The GT4 makes the dash from k 0-62mph in 4.2 seconds, significantly quicker than the 4.9sec of the GTS, while its top speed has risen by 6mph to 183mph.
+
+More torque provided by the extra engine capacity afforded the GT4 is said to help the Cayman pull its long gearing more convincingly than previously. Some criticized the GT4’s engine for lacking the drama and all-out ferocity of engine note that other Porsches featuring the 3.8-litre engine deliver, though unless you have access or a depth of experience with both of those cars, its 7800rpm redline is likely to still provide enough to satisfy.
+
+The efforts of Porsche’s engineers have clearly paid off – a lap time of 7 minutes and 40 seconds on the North Loop of the Nürburgring clearly shows that this Porsche is serious about performance. At launch, Porsche offered Cayman GT4 buyers the option of equipping their car with further options geared towards sporty or track use.
+
+These options included a Porsche Ceramic Composite Brake (PCCB) system, carbon fibre reinforced plastic (CFRP) shell seats, a custom Sport Chrono Package including a unique Track Precision app and a Club Sport Package, that added racing harnesses and fire extinguisher to the Cayman GT4’s track accouterments.

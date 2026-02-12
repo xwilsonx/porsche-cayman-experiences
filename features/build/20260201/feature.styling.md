@@ -1,0 +1,4 @@
+# Design, Styling & Interior
+Based on the 981 Cayman, the GT4 takes the standard car’s already purposeful stance and design and adds aggression. The large, vented front bumper, which makes the GT4 look like a more serious track weapon is not just for show – it improves cooling for an additional radiator. A lower ride height, lower front lip and a fixed rear wing are all clues to onlookers that this is no normal Cayman.
+
+Larger side intakes than the standard Cayman also add to the GT4’s sporting proportions, required to feed more air into the 3.8 litre power plant behind the driver. Inside the Cayman GT4, the sporty theme continues, with sport seats for driver and passenger upholstered in a combination of leather and Alcantara, with bolsters to support both under hard cornering. In front of the driver sits a compact steering wheel, which Porsche says enhances the feedback to the driver, as well as providing more precision.

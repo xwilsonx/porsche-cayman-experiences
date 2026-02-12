@@ -1,0 +1,6 @@
+# Ride & Handling
+The standard Porsche Cayman’s handling has always been one of its ultimate selling points. Unencumbered by an engine slung out the back like its bigger brother the 911, the Cayman’s mid-engine balance endows the “middle” child in the Porsche sports car family with precise and nimble handling. Add to that mix the uprated front axle from a 911 GT3, an aerodynamic package designed to spread downforce across all four wheels and Michelin Pilot Sport Cup 2 tyres, perhaps the most surprising thing about the Cayman GT4 is its compliance on the road as well as its prowess on the track.
+
+Such features are traditionally the preserve of track-specials and in many cases an extreme focus on track capability can compromise on-road comfort, making a car almost unbearable on regular road surfaces, or overly harsh on less-experienced drivers. But the Cayman GT4 drew critical praise from those that drove it thanks to its strong grip through corners providing the driver with confidence backed up by the car’s communicative chassis.
+
+Porsche’s Motorsport engineers have managed to strike an impressive balance between technical capability and on-road usability. The Cayman GT4 is stiffer-sprung than the standard car without becoming punishing over less-than-perfect surfaces, with enough suspension travel and damping to soak up bumps and undulations in the road.
